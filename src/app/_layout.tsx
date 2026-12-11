@@ -1,18 +1,75 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
+import React, { useEffect } from 'react';
+import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
-import { useColorScheme } from 'react-native';
+import { StatusBar } from 'expo-status-bar';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
 
-import { AnimatedSplashOverlay } from '@/components/animated-icon';
-import AppTabs from '@/components/app-tabs';
+import { Palette } from '@/constants/palette';
+import { PlannerProvider } from '@/context/PlannerContext';
+import { usePlanner } from '@/hooks/usePlanner';
 
-SplashScreen.preventAutoHideAsync();
+SplashScreen.preventAutoHideAsync().catch(() => {});
 
-export default function TabLayout() {
-  const colorScheme = useColorScheme();
+function RootNavigator() {
+  const { isLoading } = usePlanner();
+
+  useEffect(() => {
+    if (!isLoading) {
+      SplashScreen.hideAsync().catch(() => {});
+    }
+  }, [isLoading]);
+
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <AnimatedSplashOverlay />
-      <AppTabs />
-    </ThemeProvider>
+    <Stack
+      screenOptions={{
+        headerStyle: { backgroundColor: Palette.background },
+        headerTintColor: Palette.charcoal,
+        headerTitleStyle: { fontWeight: '700', color: Palette.charcoal },
+        headerShadowVisible: false,
+        contentStyle: { backgroundColor: Palette.background },
+      }}>
+      <Stack.Screen name="index" options={{ headerShown: false }} />
+      <Stack.Screen name="onboarding" options={{ headerShown: false }} />
+      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+      <Stack.Screen
+        name="add-syllabus"
+        options={{
+          title: 'Add Syllabus & PYQs',
+          headerBackTitle: 'Home',
+        }}
+      />
+      <Stack.Screen
+        name="topic-detail"
+        options={{
+          title: 'Topic Evidence',
+          headerBackTitle: 'Topics',
+        }}
+      />
+      <Stack.Screen
+        name="review-mappings"
+        options={{
+          title: 'Review Mappings',
+          headerBackTitle: 'Topics',
+        }}
+      />
+      <Stack.Screen
+        name="plan-setup"
+        options={{
+          title: 'Plan Setup',
+          headerBackTitle: 'Back',
+        }}
+      />
+    </Stack>
+  );
+}
+
+export default function RootLayout() {
+  return (
+    <SafeAreaProvider>
+      <PlannerProvider>
+        <StatusBar style="dark" />
+        <RootNavigator />
+      </PlannerProvider>
+    </SafeAreaProvider>
   );
 }

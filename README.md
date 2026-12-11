@@ -1,56 +1,103 @@
-# Welcome to your Expo app 👋
+<div align="center">
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,100:FDBA74&height=220&section=header&text=PYQ%20Revision%20Planner&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Study%20what%20actually%20matters.&descAlignY=60&descSize=18" width="100%" />
 
-## Get started
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=560&lines=End+sems+are+coming.;What+do+I+study%3F;Let+your+old+papers+answer." alt="typing animation" />
+</a>
 
-1. Install dependencies
+<br/>
 
-   ```bash
-   npm install
-   ```
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-F97316?style=for-the-badge&logo=react&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Building-F97316?style=for-the-badge)
+![PRs](https://img.shields.io/badge/PRs-Welcome-22C55E?style=for-the-badge)
 
-2. Start the app
+</div>
 
-   ```bash
-   npx expo start
-   ```
+<br/>
 
-In the output, you'll find options to open the app in a
+## 💡 The Idea
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Every end sem, the same question hits:
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+> **"What do I study?"**
 
-## Get a fresh project
+So I built this.
 
-When you're ready, run:
+Feed it your **syllabus** and your **previous question papers**.
+It shows you **what repeats**, so you study **what counts**.
+
+<br/>
+
+## ⚡ What It Does
+
+| | |
+|---|---|
+| 📚 **Organize** | Syllabus and PYQs, one place |
+| 🔁 **Spot** | Topics that keep coming back |
+| 🗓️ **Plan** | Day-by-day revision schedule |
+
+<br/>
+
+## 📱 Look
+
+<div align="center">
+
+| Start | Home | Plan |
+|:---:|:---:|:---:|
+| <img src="screenshots/start.png" width="260"/> | <img src="screenshots/home.png" width="260"/> | <img src="screenshots/plan.png" width="260"/> |
+
+</div>
+
+<br/>
+
+## 🚀 Run It
 
 ```bash
-npm run reset-project
+# 1. go to the project folder
+cd pyq-revision-planner
+
+# 2. install
+npm install
+
+# 3. start
+npx.cmd expo start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+**📲 On phone** → install **Expo Go**, scan the QR.
+**💻 On laptop** → press `w`, it opens on localhost.
 
-### Other setup steps
+<br/>
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## 🗺️ Roadmap
 
-## Learn more
+- [x] Syllabus and PYQ storage
+- [x] Clean mobile-first UI
+- [ ] Topic frequency analysis
+- [ ] Personalized revision plan
+- [ ] Exam date and daily hours
 
-To learn more about developing your project with Expo, look at the following resources:
+<br/>
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🤝 Contribute
 
-## Join the community
+Got an idea? Found a bug? Want to build with me?
+Open an issue, send a PR, or just say hi.
 
-Join our community of developers creating universal apps.
+<br/>
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1200&color=F97316&center=true&vCenter=true&width=460&lines=Built+by+a+student%2C+for+students.;Study+smart.+Not+everything." alt="footer typing" />
+
+<br/><br/>
+
+**Made by Supriya Karmakar**
+
+[![Instagram](https://img.shields.io/badge/Instagram-supriya__karmakarr-F97316?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/supriya_karmakarr)
+[![GitHub](https://img.shields.io/badge/GitHub-supriyakarmakarr-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/supriyakarmakarr)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDBA74,100:F97316&height=120&section=footer" width="100%" />
+
+</div>

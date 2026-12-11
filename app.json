@@ -1,12 +1,12 @@
 {
   "expo": {
-    "name": "pyq-revision-planner",
+    "name": "PYQ Revision Planner",
     "slug": "pyq-revision-planner",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "pyqrevisionplanner",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "light",
     "ios": {
       "icon": "./assets/expo.icon"
     },
@@ -28,7 +28,7 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#FFF8F0",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
