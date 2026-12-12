@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="PYQ Revision Planner" />
+<img src="readme-assets/banner.svg" width="100%" alt="PYQ Revision Planner" />
 
-<img src="assets/typing.svg" width="100%" alt="End sems are coming. What do I study? Let your old papers answer. Study smart. Not everything." />
+<img src="readme-assets/typing.svg" width="100%" alt="End sems are coming. What do I study? Let your old papers answer. Study smart. Not everything." />
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 [**💡 Idea**](#-the-idea) &nbsp;•&nbsp; [**⚡ Features**](#-what-it-does) &nbsp;•&nbsp; [**📱 Look**](#-look) &nbsp;•&nbsp; [**🚀 Run**](#-run-it) &nbsp;•&nbsp; [**🤝 Contribute**](#-contribute)
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="readme-assets/divider.svg" width="100%" alt="" />
 
 </div>
 
@@ -36,35 +36,35 @@
 
 **I got tired of guessing. So I built the answer.**
 
-<img src="assets/analysis.svg" width="100%" alt="Example chart showing how often each topic repeats across five past papers" />
+<img src="readme-assets/analysis.svg" width="100%" alt="Example chart showing how often each topic repeats across five past papers" />
 
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="readme-assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🧭 How It Works
 
 <div align="center">
-<img src="assets/flow.svg" width="100%" alt="Add syllabus, add past papers, find repeats, get your plan" />
+<img src="readme-assets/flow.svg" width="100%" alt="Add syllabus, add past papers, find repeats, get your plan" />
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="readme-assets/divider.svg" width="100%" alt="" /></div>
 
 ## ⚡ What It Does
 
 <div align="center">
-<img src="assets/features.svg" width="100%" alt="Organize, Spot, Plan" />
+<img src="readme-assets/features.svg" width="100%" alt="Organize, Spot, Plan" />
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="readme-assets/divider.svg" width="100%" alt="" /></div>
 
 ## 📱 Look
 
 <div align="center">
-<img src="assets/preview.svg" width="100%" alt="Start, Home and Plan screens of the app" />
+<img src="readme-assets/preview.svg" width="100%" alt="Start, Home and Plan screens of the app" />
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="readme-assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🛠️ Tech Stack
 
@@ -74,7 +74,7 @@
 | Runs on | Android, iOS (via Expo Go) and Web |
 | Package manager | npm |
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="readme-assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🚀 Run It
 
@@ -105,7 +105,7 @@ npx expo start
 
 </details>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="readme-assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🗺️ Roadmap
 
@@ -144,6 +144,6 @@ Released under the MIT License. See the `LICENSE` file for details.
 [![Instagram](https://img.shields.io/badge/Instagram-supriya__karmakarr-F97316?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/supriya_karmakarr)
 [![GitHub](https://img.shields.io/badge/GitHub-supriyakarmakarr-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/supriyakarmakarr)
 
-<img src="assets/footer.svg" width="100%" alt="" />
+<img src="readme-assets/footer.svg" width="100%" alt="" />
 
 </div>
