@@ -50,7 +50,7 @@
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
-## 📱 Look
+<!-- ## 📱 Look
 
 <div align="center">
 
@@ -72,7 +72,7 @@
 
 </div>
 
-<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div> -->
 
 ## 🚀 Run It
 
