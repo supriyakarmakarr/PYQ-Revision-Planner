@@ -2,11 +2,9 @@
 
 <img src="assets/banner.svg" width="100%" alt="PYQ Revision Planner" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=800&color=F97316&center=true&vCenter=true&width=600&lines=End+sems+are+coming.;What+do+I+study%3F;Let+your+old+papers+answer.;Study+smart.+Not+everything." alt="typing animation" />
-</a>
+<img src="assets/typing.svg" width="100%" alt="End sems are coming. What do I study? Let your old papers answer. Study smart. Not everything." />
 
-<br/><br/>
+<br/>
 
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-F97316?style=for-the-badge&logo=react&logoColor=white)
@@ -34,10 +32,20 @@
 
 <div align="center">
 
+<br/>
+
 **I got tired of guessing. So I built the answer.**
 
-<img src="assets/analysis.svg" width="100%" alt="Example of repeated topics across papers" />
+<img src="assets/analysis.svg" width="100%" alt="Example chart showing how often each topic repeats across five past papers" />
 
+</div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## 🧭 How It Works
+
+<div align="center">
+<img src="assets/flow.svg" width="100%" alt="Add syllabus, add past papers, find repeats, get your plan" />
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
@@ -53,38 +61,49 @@
 ## 📱 Look
 
 <div align="center">
-
-**Start**
-
-<img src="screenshots/start.png" width="85%" alt="Start screen" />
-
-<br/><br/>
-
-**Home**
-
-<img src="screenshots/home.png" width="85%" alt="Home screen" />
-
-<br/><br/>
-
-**Plan**
-
-<img src="screenshots/plan.png" width="85%" alt="Plan screen" />
-
+<img src="assets/preview.svg" width="100%" alt="Start, Home and Plan screens of the app" />
 </div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## 🛠️ Tech Stack
+
+| Layer | Tool |
+|:---|:---|
+| Framework | [Expo](https://expo.dev) + [React Native](https://reactnative.dev) |
+| Runs on | Android, iOS (via Expo Go) and Web |
+| Package manager | npm |
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🚀 Run It
 
+**You need:** [Node.js](https://nodejs.org) (LTS) and [Git](https://git-scm.com).
+
 ```bash
+git clone https://github.com/supriyakarmakarr/pyq-revision-planner.git
 cd pyq-revision-planner
 npm install
-npx.cmd expo start
+npx expo start
 ```
 
 | 📲 Phone | 💻 Laptop |
 |:---|:---|
-| Install **Expo Go** and scan the QR | Press `w` to open on localhost |
+| Install **Expo Go**, scan the QR code (phone and laptop on the same Wi-Fi) | Press `w` in the terminal to open on localhost |
+
+<details>
+<summary><b>🧯 Something not working? Click here</b></summary>
+
+<br/>
+
+| Problem | Fix |
+|:---|:---|
+| `npx` is blocked on Windows PowerShell | Run `npx.cmd expo start` instead, or run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once |
+| Phone cannot connect to the QR code | Use `npx expo start --tunnel` |
+| Weird errors after pulling new changes | Delete `node_modules`, run `npm install`, then `npx expo start -c` to clear the cache |
+| Port already in use | Press `Y` when Expo offers another port |
+
+</details>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
 
@@ -99,22 +118,32 @@ npx.cmd expo start
 ## 🤝 Contribute
 
 Idea? Bug? Want to build this with me?
-Open an issue, send a PR, or just say hi.
+
+1. Fork the repo and create a branch: `git checkout -b my-idea`
+2. Make your change and commit it
+3. Open a pull request, or just open an issue and say hi
+
+## 📄 License
+
+Released under the MIT License. See the `LICENSE` file for details.
 
 <div align="center">
 
+<br/>
+
 **⭐ If this saves your sem, drop a star.**
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<br/>
 
 **Built by Supriya Karmakar**
+<br/>
 <sub>a student, for students</sub>
 
-<br/>
+<br/><br/>
 
 [![Instagram](https://img.shields.io/badge/Instagram-supriya__karmakarr-F97316?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/supriya_karmakarr)
 [![GitHub](https://img.shields.io/badge/GitHub-supriyakarmakarr-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/supriyakarmakarr)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FDBA74,100:F97316&height=120&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
 
 </div>
